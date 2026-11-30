@@ -1,4 +1,5 @@
 Let's Shop0220 link check
 
-Every link that could be checked still opens. Nothing was hidden.
+These links look like the page is gone. They were hidden so shoppers will not land on a missing page. Delete the hidden line, or paste a new link.
 
+- Dresses | A New Day Satin Midi Slip Dress | https://www.target.com/p/women-s-satin-spray-midi-slip-dress-a-new-day/-/A-94925373
